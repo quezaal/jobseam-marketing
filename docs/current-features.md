@@ -1,6 +1,6 @@
 # JobSeam current features and workflow scope
 
-## Command Center
+## Dashboard
 
 The staff landing page brings together recent jobs, consultant reviews, work authorization alerts and run status. The marketing screenshot is a light-theme capture from the application using local synthetic API fixtures. Its workspace, sign-in, consultant names, job details and counts are samples. Use a fixture-based capture for future replacements.
 

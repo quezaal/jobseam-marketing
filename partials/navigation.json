@@ -3,7 +3,7 @@
   {"label": "Product", "items": [
     {"href": "/how-it-works", "label": "How It Works"},
     {"href": "/features", "label": "All Features"},
-    {"href": "/features#command-center", "label": "Command Center"},
+    {"href": "/features#command-center", "label": "Dashboard"},
     {"href": "/features#existing-bench", "label": "Bench Sales & Recruiting"},
     {"href": "/features#consultant-workspace", "label": "Consultant Management"},
     {"href": "/features#work-authorization", "label": "Immigration & HR Compliance"},

@@ -335,7 +335,7 @@ const SCENES = [
   {
     duration: 6000,
     label: "TALENT OVERVIEW",
-    narration: "The Talent Overview is the advisor command center. Status donut, seniority breakdown, profile completion, placement-readiness, practice distribution, and sponsorship chart. Your entire bench at a glance.",
+    narration: "The Talent Overview is the advisor dashboard. Status donut, seniority breakdown, profile completion, placement-readiness, practice distribution, and sponsorship chart. Your entire bench at a glance.",
     onEnter: () => { setTimeout(() => show('c5a'), 600); },
     onExit: () => hide('c5a')
   },
@@ -682,7 +682,7 @@ setTimeout(togglePlay, 1500);
   </div>
   <div class="scene-body">
     <div class="scene-left">
-      <div class="narration">Talent Overview is the advisor's command center for their entire roster. Status donut, seniority breakdown, sponsorship chart, profile completion bars, consultants-added trend, practice distribution, and top target roles, all in one page. Labels adapt: this apex-consulting view shows 'Consultants'. A university group shows 'Students'.</div>
+      <div class="narration">Talent Overview is the advisor's dashboard for their entire roster. Status donut, seniority breakdown, sponsorship chart, profile completion bars, consultants-added trend, practice distribution, and top target roles, all in one page. Labels adapt: this apex-consulting view shows 'Consultants'. A university group shows 'Students'.</div>
       <div class="callouts"><div class='callout'><span class='callout-icon'>◈</span><div><strong>Stats bar</strong>: Total, Profile Complete %, Active Pods, Ready to Place, Need Sponsorship: five top-line numbers at a glance.</div></div><div class='callout'><span class='callout-icon'>🍩</span><div><strong>Status donut</strong>: invited → new → needs_review → ready → placed → archived. See exactly where your pipeline is stuck.</div></div><div class='callout'><span class='callout-icon'>📊</span><div><strong>Seniority breakdown</strong>: junior / mid / senior / principal / director distribution by headcount. Know your bench composition.</div></div><div class='callout'><span class='callout-icon'>📈</span><div><strong>Trend chart</strong>: Consultants added over the last 8 weeks. Spot hiring patterns.</div></div><div class='callout'><span class='callout-icon'>🎯</span><div><strong>Practice breakdown</strong>: Cloud Engineering, Data Engineering, etc., showing where your bench specializes.</div></div><div class='callout'><span class='callout-icon'>🏷</span><div><strong>Configurable labels</strong>: Every 'Consultant' label here becomes 'Student' for a university group. Set in Settings → Terminology.</div></div></div>
       
     </div>
