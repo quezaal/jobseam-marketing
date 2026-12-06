@@ -34,6 +34,7 @@ Static website for jobseam.com. Preview from this directory with `python3 serve.
 - `pricing.html`: monthly Solo $99, Early Adopter $199, Starter $299, Growth $699. Annual prepayment is $990 / $1,990 / $2,990 / $6,990. Trial requests use the demo page. Enterprise inquiry. Core matching, employer LCA, 12 PDF/Word PAF templates and OPT/STEM OPT record tracking in every listed team plan, subject to module/US-market enablement.
 - `demo.html`: 20-minute demo and trial requests by email. Email drafts preserve the selected plan, billing preference and use case.
 - `jobseam-onepager.html`: concise product overview replacing unvalidated outcome claims.
+- `jobseam-onepager.pdf`: regenerate after editing the one-pager with `node scripts/make-onepager-pdf.cjs` (needs Node 22+ and Google Chrome; set `CHROME_PATH` elsewhere). It serves the site locally, hides the header and footer, and prints an A4 PDF.
 - `assets/marketing.css` and `assets/marketing.js`: shared responsive styles and booking integration.
 
 The existing detailed feature guide remains available for evaluation. `index_v1.html`, older decks, launch guides, video presentation and deck and go-to-market PDFs are historical material; they were not regenerated and may contain old pricing or claims. New sales pages do not link those PDFs. The one-pager PDF has been regenerated from the current overview. Archived HTML pages carry a historical-content notice and noindex. robots.txt allows crawling so crawlers can read noindex.
