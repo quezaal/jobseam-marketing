@@ -85,7 +85,7 @@ The worker compliance workspace records petition references, I-9/E-Verify status
 
 ## Pricing and entitlement boundary
 
-Published marketing prices remain Founding $199/month or $1,990/year; Starter $299/month or $2,990/year; Growth $699/month or $6,990/year. Annual prepayment covers 12 months for the cost of 10 monthly payments. Founding is limited to the first five companies. Current capacities are 5 users/100 talent profiles/1 mailbox/US; 5 users/200 profiles/1 mailbox/US; and 15 users/1,000 profiles/5 mailboxes/5 supported markets, respectively.
+Published marketing prices remain Founding $199/month or $1,990/year; Starter $299/month or $2,990/year; Growth $699/month or $6,990/year. Annual prepayment covers 12 months for the cost of 10 monthly payments. Founding is limited to the first 20 customers. Current capacities are 5 users/100 talent profiles/1 mailbox/US; 5 users/200 profiles/1 mailbox/US; and 15 users/1,000 profiles/5 mailboxes/5 supported markets, respectively.
 
 Marketing includes core workflows across team plans; plan capacity, module enablement, US market access and external provider prerequisites still apply. Education/institutional scope, larger capacity, private hosting, custom integration and migration services require scoping. Marketing changes do not implement subscription enforcement, billing or a contractual entitlement change.
 
