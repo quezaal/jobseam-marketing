@@ -7,7 +7,7 @@
   const incumbent = document.getElementById('package-incumbent');
   const total = document.getElementById('package-total');
   const contact = document.getElementById('package-contact');
-  const presets = { onblick: ['lca', 'i9', 'opt'], oorwin: ['i9'], ceipal: ['vms'] };
+  const presets = { compliance: ['lca', 'i9', 'opt'], bench: ['i9'], vms: ['vms'] };
   const includedByPlan = { founding: ['lca', 'i9', 'opt'] };
   const basePrices = new Map([...document.querySelectorAll('.price[data-plan]')].map(node => [node.dataset.plan, node.dataset]));
   const money = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD' });
