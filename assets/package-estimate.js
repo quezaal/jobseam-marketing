@@ -8,6 +8,7 @@
   const total = document.getElementById('package-total');
   const contact = document.getElementById('package-contact');
   const presets = { onblick: ['lca', 'i9', 'opt'], oorwin: ['i9'], ceipal: ['vms'] };
+  const includedByPlan = { founding: ['lca', 'i9', 'opt'] };
   const basePrices = new Map([...document.querySelectorAll('.price[data-plan]')].map(node => [node.dataset.plan, node.dataset]));
   const money = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD' });
 
@@ -33,14 +34,19 @@
     const annual = document.querySelector('input[name="billing"]:checked').value === 'annual';
     const price = basePrices.get(plan.value);
     const base = annual ? Number(price.annual) / 12 : Number(price.monthly);
+    const planIncludes = includedByPlan[plan.value] || [];
+    const isIncluded = line => planIncludes.includes(line.option.value);
     const selected = lines.filter(line => line.option.checked);
-    const quoted = selected.filter(({ input }) => input.value !== '' && input.validity.valid);
-    const unresolved = selected.length - quoted.length;
+    const included = selected.filter(isIncluded);
+    const priced = selected.filter(line => !isIncluded(line));
+    const quoted = priced.filter(({ input }) => input.value !== '' && input.validity.valid);
+    const unresolved = priced.length - quoted.length;
     const estimate = base + quoted.reduce((sum, { input }) => sum + input.valueAsNumber, 0);
-    for (const line of lines) line.wrap.hidden = !line.option.checked;
+    for (const line of lines) line.wrap.hidden = !line.option.checked || isIncluded(line);
     const summary = [
       annual ? `Base plan: ${money.format(Number(price.annual))} prepaid annually (${money.format(base)}/month equivalent).` : `Base plan: ${money.format(base)}/month.`,
       'SeamBud Basic: included at no separate charge.',
+      ...(included.length ? [`Included in the ${plan.selectedOptions[0].text}: ${included.map(({ label }) => label).join(', ')}.`] : []),
       `${unresolved ? 'Known subtotal' : 'Estimated total'}: ${money.format(estimate)}/month${annual ? ' equivalent' : ''}.`,
     ];
     if (unresolved) summary.push(`${unresolved} selected ${unresolved === 1 ? 'item needs' : 'items need'} a rate. The subtotal excludes those costs.`);
@@ -56,7 +62,7 @@
     }));
     const body = [
       `Please confirm this JobSeam package: ${plan.selectedOptions[0].text} with ${annual ? 'annual' : 'monthly'} billing.`,
-      ...selected.map(({ label }) => `• ${label}`),
+      ...selected.map(line => `• ${line.label}${isIncluded(line) ? ' (included)' : ''}`),
     ].join('\n');
     contact.href = `mailto:sales@jobseam.com?subject=${encodeURIComponent('JobSeam package quote')}&body=${encodeURIComponent(body)}`;
   }
