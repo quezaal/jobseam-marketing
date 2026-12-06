@@ -70,3 +70,22 @@ nav a[aria-current="location"]{color:var(--olive);text-decoration:underline;text
 .feature-reference .sec-sub{font-size:15px;margin-bottom:18px;line-height:1.65}
 .feature-reference .tab-pane{padding-top:24px}
 @media(max-width:640px){.feature-reference .site-header{padding:24px 0 20px}.feature-reference .sec-h2{font-size:24px}}
+
+.feature-reference .tab-pane { display: block; }
+.feature-reference :is(.tab-pane, .guide-plan-panel)[hidden] { display: none; }
+.feature-reference :is(.tab-pane, .guide-plan-panel) { scroll-margin-top: 1rem; }
+.feature-reference .tab-bar .guide-tab-list .tab-btn {
+  border-bottom: 3px solid transparent;
+  color: var(--sub);
+  text-decoration: none;
+}
+.feature-reference .tab-bar .guide-tab-list .tab-btn[aria-selected="true"] {
+  background: #f2f5ed;
+  border-bottom-color: var(--electric);
+  color: var(--electric);
+}
+.feature-reference .guide-plan-bar { width: 100%; margin-bottom: 1rem; }
+.feature-reference .guide-plan-panel { padding: 1.25rem; margin-bottom: 1rem; }
+.feature-reference .guide-plan-panel h3 { margin-bottom: .35rem; }
+.feature-reference .guide-plan-panel p { margin-bottom: .75rem; }
+.feature-reference .guide-follow-up { margin-top: 1rem; }

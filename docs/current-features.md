@@ -7,6 +7,8 @@ The staff landing page brings together recent jobs, consultant reviews, work aut
 
 Reviewed against the application source on October 30, 2026. This describes implemented code, not a production deployment certification. Availability depends on deployment version, group feature configuration, role, supported market, and configured providers. Historical plans are not a feature contract.
 
+The Dashboard separates jobs awaiting enrichment from listings missing descriptions. The filtered job lists let staff follow progress or open the original posting. Admin → Background Tasks shows group activity and lets group admins pause or resume new SeamBud work.
+
 ## Supported audiences
 
 | Audience | Relevant workflows | Scope |

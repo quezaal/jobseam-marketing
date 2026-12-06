@@ -67,7 +67,7 @@ const primaryTabs = featureTabSet(primaryList, index => {
   pushFeatureHash(panel.id);
   if (primaryList.getBoundingClientRect().top <= 1) panel.scrollIntoView({ block: 'start' });
 });
-const complianceList = document.querySelector('[data-compliance-tabs]');
+const complianceList = document.querySelector('[data-compliance-tabs], [data-guide-plan-tabs]');
 const complianceTabs = complianceList ? featureTabSet(complianceList, index => {
   complianceTabs.select(index);
   pushFeatureHash(complianceTabs.panels[index].id);
@@ -82,7 +82,8 @@ function syncFeatureHash() {
   updateBillingVisibility(primaryTabs.panels[index]);
   complianceTabs?.select(Math.max(nested, 0));
   if (nested >= 0) {
-    document.getElementById('compliance').scrollIntoView({ block: 'start' });
+    const nestedHeading = document.getElementById(complianceList.matches('[data-guide-plan-tabs]') ? 'plans' : 'compliance');
+    nestedHeading?.scrollIntoView({ block: 'start' });
   } else if (primary >= 0) {
     target.scrollIntoView({ block: 'start' });
   }
