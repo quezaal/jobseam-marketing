@@ -198,7 +198,7 @@ body{background:var(--bg);color:var(--text);font-family:var(--font);font-size:14
         </div>
       </div>
       <div class="aud-message" style="margin-top:14px;">
-        <strong style="color:var(--text)">Resonating message:</strong> "What if you walked in every morning to a list of already-matched reqs with your consultants scored? No inbox triage. No guesswork. Just the 5 best submissions for today — ready to go."
+        <strong style="color:var(--text)">Resonating message:</strong> "What if you walked in every morning to a list of already-matched requirements with your consultants scored? No inbox triage. No guesswork. Just the 5 best submissions for today — ready to go."
       </div>
     </div>
 
@@ -350,7 +350,7 @@ body{background:var(--bg);color:var(--text);font-family:var(--font);font-size:14
       <div class="target-card">
         <div class="target-icon">▶</div>
         <div class="target-title">YouTube Content</div>
-        <div class="target-body">2 videos/month. Tutorial: "How to run AI bench matching in 5 minutes." Pain: "Why bench sales reps miss 30% of reqs." SEO: "bench sales software," "staffing automation." Build subscriber list as warm prospects.</div>
+        <div class="target-body">2 videos/month. Tutorial: "How to run AI bench matching in 5 minutes." Pain: "Why bench sales reps miss 30% of requirements." SEO: "bench sales software," "staffing automation." Build subscriber list as warm prospects.</div>
         <div class="target-tactic">SEO rankings and warm demo requests</div>
       </div>
       <div class="target-card">
@@ -447,8 +447,8 @@ https://jobseam.com/demo?utm_source=linkedin&utm_medium=organic_social&utm_campa
     <div class="post-box" id="p2">
 What if you walked in every morning to this:
 
-✅ 12 new reqs from vendor emails: already extracted, structured, ready to review
-✅ Top 5 consultants scored for each req, ranked by % match
+✅ 12 new requirements from vendor emails: already extracted, structured, ready to review
+✅ Top 5 consultants scored for each requirement, ranked by % match
 ✅ One-click RTR for the top candidates
 
 No inbox triage. No spreadsheet hunting. No guessing.
@@ -459,7 +459,7 @@ What happens behind the scenes overnight:
 
 1. Vendor emails hit a dedicated mailbox you configure
 2. AI reads every email, extracts job title, skills, rate, location, visa
-3. Duplicate reqs from the same blast auto-group: no noise
+3. Duplicate requirements from the same blast auto-group: no noise
 4. You review in 10 minutes. Approve the real ones. Set rules to auto-approve trusted vendors.
 5. Match runs against your bench: every consultant scored
 
@@ -511,12 +511,12 @@ The question is how many placements you're losing to slow RTRs right now.
 Hot take: The biggest missed opportunity in IT staffing isn't sourcing. It's matching.
 
 Every firm I've seen has a decently-sized bench.
-Most have a steady flow of vendor reqs.
+Most have a steady flow of vendor requirements.
 
 The gap is in connecting them: reliably, at speed, at scale.
 
 The traditional workflow:
-1. Read the req email manually
+1. Read the requirement email manually
 2. Think of who might fit
 3. Check your spreadsheet or ATS
 4. Draft the RTR from memory
@@ -527,7 +527,7 @@ The new way:
 2. Walk in to scored candidates
 3. One-click RTR by 9am
 
-Same bench. Same reqs. A cycle that used to take until tomorrow, done before 9am.
+Same bench. Same requirements. A cycle that used to take until tomorrow, done before 9am.
 
 In a market where a prime vendor routes to whoever responds first, that gap is everything.
 
@@ -544,14 +544,14 @@ This is the shift we're building for at JobSeam. Curious what others are seeing 
     <div class="post-box" id="p5">
 If you're a consultant on bench feeling frustrated with slow placements, this might explain why.
 
-Most bench sales teams are still matching skills to reqs manually.
+Most bench sales teams are still matching skills to requirements manually.
 
 That means they might be missing roles where your exact skills fit, because the title didn't match, the email got buried, or someone else got to the RTR first.
 
 What changes when your team uses AI matching:
 
 Your resume gets AI-parsed into a structured skills profile
-Every live req is scored against your exact skills, not just job title
+Every live requirement is scored against your exact skills, not just job title
 Skill gaps get identified before you submit, so you get coached, not rejected
 Visa and rate filters applied upfront: no surprises at offer stage
 
@@ -581,7 +581,7 @@ Bench sales, the old way:
 Bench sales with JobSeam:
 
 ✅ Emails auto-processed overnight
-✅ AI scores every consultant vs every req
+✅ AI scores every consultant vs every requirement
 ✅ Dedup rules + auto-approve for trusted vendors
 ✅ Full audit log: every action timestamped
 ✅ Walk in to ranked matches, ready to send
@@ -607,17 +607,17 @@ Same market. Different game.
 "If you run an IT staffing firm and your bench sales team is manually reading vendor email blasts every morning. I want to show you exactly how much that's costing you. Not just in time. In placements."
 
 [0:30–1:30]
-"The C2C and bench-to-bench staffing market deals with a huge volume of job req emails every single day. Vendor blasts, prime vendor lists, recruiter group emails. And a lot of bench sales teams handle it the same way: Copy. Paste. Scan. Guess. Send."
+"The C2C and bench-to-bench staffing market deals with a huge volume of job requirement emails every single day. Vendor blasts, prime vendor lists, recruiter group emails. And a lot of bench sales teams handle it the same way: Copy. Paste. Scan. Guess. Send."
 
-"From talking with bench sales teams and reviewing how these workflows actually run, req research and manual matching can eat up several hours a day per rep. Multiply that across a team, and it adds up to a lot of time spent just answering one question: 'who on my bench fits this req?'"
+"From talking with bench sales teams and reviewing how these workflows actually run, requirement research and manual matching can eat up several hours a day per rep. Multiply that across a team, and it adds up to a lot of time spent just answering one question: 'who on my bench fits this requirement?'"
 
 [1:30–2:30]
 "It's not just about time. It's about what happens when you're slow. In bench sales, being quick to send the RTR often matters as much as being the right fit. If your process is manual, you risk losing placements to firms that are simply moving faster. Not smarter. Just faster."
 
 [2:30–3:30]
-"JobSeam is an AI-powered job market intelligence platform that automates three things: first, it reads your vendor email inbox and extracts structured req data overnight. Second, it scores every consultant on your bench against every open req in seconds. Third, it gives your team a one-click RTR workflow with a full audit trail."
+"JobSeam is an AI-powered job market intelligence platform that automates three things: first, it reads your vendor email inbox and extracts structured requirement data overnight. Second, it scores every consultant on your bench against every open requirement in seconds. Third, it gives your team a one-click RTR workflow with a full audit trail."
 
-"This isn't an ATS. You're not looking for candidates. You already have them. This is the missing tool for the firm that has a bench and needs to move faster on reqs."
+"This isn't an ATS. You're not looking for candidates. You already have them. This is the missing tool for the firm that has a bench and needs to move faster on requirements."
 
 [3:30–4:30]
 "Here's the logic behind the ROI case: if your team could send more relevant RTRs per day because the matching is instant, and your placement rate holds steady, you'd expect more pipeline output without adding headcount. This is the model we're building toward, not a measured result yet."
@@ -633,30 +633,30 @@ Same market. Different game.
     <div class="card-title">Video 2: "JobSeam Demo: AI Bench Sales Matching in 5 Minutes" (Product demo)</div>
     <div class="card-meta"><span class="tag tag-green">Product demo</span><span>Target: All buyers</span><span>SEO: "jobseam demo", "bench sales automation", "IT staffing AI"</span></div>
     <div class="post-box" id="yt2">[0:00–0:20]
-"I'm going to show you the entire JobSeam bench sales workflow in 5 minutes, from a new req arriving by email to a scored match to a sent RTR. Everything live."
+"I'm going to show you the entire JobSeam bench sales workflow in 5 minutes, from a new requirement arriving by email to a scored match to a sent RTR. Everything live."
 
 [0:20–1:30]
-[Screen: Req Inbox]
-"So here's the Req Inbox. These are vendor emails that arrived overnight, already parsed by AI into structured job cards. I can see the job title, the required skills, the rate range, location, and visa requirements, all extracted automatically from the original email."
+[Screen: Requirement Inbox]
+"So here's the Requirement Inbox. These are vendor emails that arrived overnight, already parsed by AI into structured job cards. I can see the job title, the required skills, the rate range, location, and visa requirements, all extracted automatically from the original email."
 
-"See this group here: 'Java Tech Lead, Remote, $75-85/hr'? This req arrived from three different vendors on the same day. JobSeam auto-grouped them, so I see one entry, not three duplicates. I can expand to see every version side by side and pick the best one."
+"See this group here: 'Java Tech Lead, Remote, $75-85/hr'? This requirement arrived from three different vendors on the same day. JobSeam auto-grouped them, so I see one entry, not three duplicates. I can expand to see every version side by side and pick the best one."
 
 "I'm going to approve this one. It moves straight into the Jobs page."
 
 [1:30–3:00]
 [Screen: Match page]
-"Now I'm on the Match page. I've selected that Java Tech Lead req. JobSeam has already scored every consultant on my bench against it. I can see the match percentage, the matched skills in green, the missing skills in amber, seniority, and visa status."
+"Now I'm on the Match page. I've selected that Java Tech Lead requirement. JobSeam has already scored every consultant on my bench against it. I can see the match percentage, the matched skills in green, the missing skills in amber, seniority, and visa status."
 
-"Arjun at 94% is the obvious first call. Spring Boot maps to Spring Framework. That's semantic matching, not just keyword search. He's got 8 years, H1B, and his rate expectation is within the req range."
+"Arjun at 94% is the obvious first call. Spring Boot maps to Spring Framework. That's semantic matching, not just keyword search. He's got 8 years, H1B, and his rate expectation is within the requirement range."
 
 "If I click into his profile I can see his full resume, RTR history, notes, and which vendors he's already been submitted to."
 
 [3:00–4:00]
 [Screen: RTR workflow]
-"To send an RTR: one click. The system logs the action, the timestamp, which consultant, which req, which vendor contact. That's the audit trail. If a manager or client ever asks 'did we submit this person to this vendor?' The answer is right here, with a timestamp."
+"To send an RTR: one click. The system logs the action, the timestamp, which consultant, which requirement, which vendor contact. That's the audit trail. If a manager or client ever asks 'did we submit this person to this vendor?' The answer is right here, with a timestamp."
 
 [4:00–5:00]
-"That's the full workflow. Req ingestion, AI matching, scored results, one-click RTR, full audit. All in a single platform."
+"That's the full workflow. Requirement ingestion, AI matching, scored results, one-click RTR, full audit. All in a single platform."
 
 "Link in the description to try it yourself, or book a 30-minute demo where I'll do this live with your own consultant data. The match scores get a lot more interesting when they're real."</div>
     <button class="copy-btn" onclick="copyPost('yt2', this)">Copy</button>
@@ -676,17 +676,17 @@ Same market. Different game.
       <div style="padding:14px 16px;background:var(--bg3);border:1px solid var(--border);border-radius:8px;">
         <div style="font-size:11px;font-weight:700;color:var(--electric);margin-bottom:4px;">VARIANT A — Pain-first</div>
         <div style="font-size:18px;font-weight:800;letter-spacing:-.03em;">"Stop losing placements to slow RTRs."</div>
-        <div style="font-size:12px;color:var(--sub);margin-top:4px;">Subhead: JobSeam automates bench-to-req matching so your team sends the right candidate first — every time.</div>
+        <div style="font-size:12px;color:var(--sub);margin-top:4px;">Subhead: JobSeam automates bench-to-requirement matching so your team sends the right candidate first — every time.</div>
       </div>
       <div style="padding:14px 16px;background:var(--bg3);border:1px solid var(--border);border-radius:8px;">
         <div style="font-size:11px;font-weight:700;color:var(--electric);margin-bottom:4px;">VARIANT B — Benefit-first</div>
-        <div style="font-size:18px;font-weight:800;letter-spacing:-.03em;">"Your bench. Every open req. Matched in seconds."</div>
+        <div style="font-size:18px;font-weight:800;letter-spacing:-.03em;">"Your bench. Every open requirement. Matched in seconds."</div>
         <div style="font-size:12px;color:var(--sub);margin-top:4px;">Subhead: AI-powered job market intelligence platform for IT staffing firms. From vendor email to scored match to sent RTR — automatically.</div>
       </div>
       <div style="padding:14px 16px;background:var(--bg3);border:1px solid var(--border);border-radius:8px;">
         <div style="font-size:11px;font-weight:700;color:var(--electric);margin-bottom:4px;">VARIANT C — Outcome-first</div>
         <div style="font-size:18px;font-weight:800;letter-spacing:-.03em;">"More RTRs sent. Same team. No extra hours."</div>
-        <div style="font-size:12px;color:var(--sub);margin-top:4px;">Subhead: JobSeam automates the manual work in bench sales — req extraction, skill matching, RTR workflow — so your reps focus on closing, not searching.</div>
+        <div style="font-size:12px;color:var(--sub);margin-top:4px;">Subhead: JobSeam automates the manual work in bench sales — requirement extraction, skill matching, RTR workflow — so your reps focus on closing, not searching.</div>
       </div>
     </div>
   </div>
@@ -699,9 +699,9 @@ Headline: "From inbox chaos to ranked matches, overnight."
 Subhead: "Configure a dedicated email address. Point your vendors at it. JobSeam does the rest."
 
 Step 1: "Email arrives": "Vendor blasts, prime vendor lists, recruiter emails. They all flow into your dedicated JobSeam inbox."
-Step 2: "AI extracts": "Our LLM reads every email and pulls out structured job data: title, skills, rate, visa requirements. Multi-req emails split automatically."
+Step 2: "AI extracts": "Our LLM reads every email and pulls out structured job data: title, skills, rate, visa requirements. Multi-requirement emails split automatically."
 Step 3: "You review": "Approve the real ones in minutes. Set rules to auto-approve your trusted vendors. They flow straight through."
-Step 4: "AI matches": "Every consultant on your bench is scored against every approved req. Exact skill matching + semantic equivalence."
+Step 4: "AI matches": "Every consultant on your bench is scored against every approved requirement. Exact skill matching + semantic equivalence."
 Step 5: "RTR sent": "One click from the match panel. Logged, timestamped, attributed. Full audit trail."
 
 SECTION: "Why JobSeam"
@@ -811,8 +811,8 @@ Secondary: "See Pricing"</div>
         <div class="caption">Inbox overflowing with vendor emails (47 unread)</div>
       </div>
       <div class="scene-script">
-        <strong>Visual:</strong> Closeup of a email inbox. Subject lines scrolling: "Java Dev available", "Hot reqs – urgent", "React developer bench", "Please market our consultants"... 47 unread, 3 starred, none processed. Clock shows 8:45am.
-        <div class="scene-vo">Voiceover: "Every morning, your bench sales team wakes up to this. 40 vendor emails. No time to read them all. And somewhere in there, the req that could have been your next placement."</div>
+        <strong>Visual:</strong> Closeup of a email inbox. Subject lines scrolling: "Java Dev available", "Hot requirements – urgent", "React developer bench", "Please market our consultants"... 47 unread, 3 starred, none processed. Clock shows 8:45am.
+        <div class="scene-vo">Voiceover: "Every morning, your bench sales team wakes up to this. 40 vendor emails. No time to read them all. And somewhere in there, the requirement that could have been your next placement."</div>
       </div>
     </div>
   </div>
@@ -826,11 +826,11 @@ Secondary: "See Pricing"</div>
     <div class="scene-body">
       <div class="scene-visual">
         <div class="icon">⚡</div>
-        <div class="caption">JobSeam dashboard, clean req inbox with 12 structured cards</div>
+        <div class="caption">JobSeam dashboard, clean requirement inbox with 12 structured cards</div>
       </div>
       <div class="scene-script">
-        <strong>Visual:</strong> Cut to the JobSeam Req Inbox. Clean UI. 12 job cards, already extracted and structured. Title, skills, rate range, location, visa all visible at a glance. A "94% match · Arjun M." badge glows.
-        <div class="scene-vo">Voiceover: "With JobSeam, those 40 emails become 12 structured req cards overnight. AI reads every one, extracts the job data, and groups the duplicates."</div>
+        <strong>Visual:</strong> Cut to the JobSeam Requirement Inbox. Clean UI. 12 job cards, already extracted and structured. Title, skills, rate range, location, visa all visible at a glance. A "94% match · Arjun M." badge glows.
+        <div class="scene-vo">Voiceover: "With JobSeam, those 40 emails become 12 structured requirement cards overnight. AI reads every one, extracts the job data, and groups the duplicates."</div>
       </div>
     </div>
   </div>
@@ -847,9 +847,9 @@ Secondary: "See Pricing"</div>
         <div class="caption">Match view with animated score bars filling up</div>
       </div>
       <div class="scene-script">
-        <strong>Visual:</strong> Match page. A req selected. Match score bars animate in: 94% (green), 87% (green), 61% (amber). Skill chips: green = matched, amber = partial. Click on Arjun → detail pane slides in: full skills, experience, visa, RTR history.
+        <strong>Visual:</strong> Match page. A requirement selected. Match score bars animate in: 94% (green), 87% (green), 61% (amber). Skill chips: green = matched, amber = partial. Click on Arjun → detail pane slides in: full skills, experience, visa, RTR history.
         <strong style="display:block;margin-top:8px;">Key visual:</strong> Bar fills from 0 to 94% with a soft ease curve. This is the brand moment. Show it in full.
-        <div class="scene-vo">Voiceover: "Open any req and see every consultant on your bench already scored. Not just keyword matching. Semantic equivalence. Spring Boot and Spring Framework. Java and J2EE. Real matching."</div>
+        <div class="scene-vo">Voiceover: "Open any requirement and see every consultant on your bench already scored. Not just keyword matching. Semantic equivalence. Spring Boot and Spring Framework. Java and J2EE. Real matching."</div>
       </div>
     </div>
   </div>
@@ -866,7 +866,7 @@ Secondary: "See Pricing"</div>
         <div class="caption">RTR button click → success state → audit log entry</div>
       </div>
       <div class="scene-script">
-        <strong>Visual:</strong> "Send RTR" button highlighted in toolbar. Click. Brief send animation. Confirmation: "RTR sent, logged at 9:03am." Cut to audit log row: timestamp, actor, candidate name, req ID, vendor. All in 2 seconds.
+        <strong>Visual:</strong> "Send RTR" button highlighted in toolbar. Click. Brief send animation. Confirmation: "RTR sent, logged at 9:03am." Cut to audit log row: timestamp, actor, candidate name, requirement ID, vendor. All in 2 seconds.
         <div class="scene-vo">Voiceover: "One click. RTR sent, logged, timestamped. Every submission traceable. No more 'did we send this person to that vendor?' The answer is right here."</div>
       </div>
     </div>

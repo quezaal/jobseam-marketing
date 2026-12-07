@@ -26,7 +26,7 @@ JobSeam is the newest entrant and the only one built from scratch on a modern ar
 - **Target:** Mid-to-large staffing agencies (50–500+ recruiters), all verticals
 - **Pricing:** No public tiers. Estimated $99–$150+/user/month; enterprise deals $20K–$100K+/year. Per-user.
 - **Key features:** Full ATS + CRM, 300+ marketplace integrations, VMS integration, Bullhorn Analytics, back-office via partner integrations, mobile app, Bullhorn AI (via Textkernel acquisition ~2023)
-- **Weaknesses vs JobSeam:** No OPT/STEM or LCA/PAF compliance built in; AI matching is bolt-on (acquired, not native); per-user pricing prohibitive for small IT firms; heavy multi-week implementation; no email req ingestion native workflow; no built-in market intelligence dashboard
+- **Weaknesses vs JobSeam:** No OPT/STEM or LCA/PAF compliance built in; AI matching is bolt-on (acquired, not native); per-user pricing prohibitive for small IT firms; heavy multi-week implementation; no email requirement ingestion native workflow; no built-in market intelligence dashboard
 - **Recent direction:** Acquiring upward (Textkernel, Connexys, Invenias, Herefish). Pushing toward enterprise and global — moving away from the SMB segment JobSeam targets
 
 ---
@@ -36,7 +36,7 @@ JobSeam is the newest entrant and the only one built from scratch on a modern ar
 - **Target:** IT staffing and consulting firms, mid-to-large (20+ recruiters)
 - **Pricing:** Custom/enterprise, per-seat. No public tiers. Expensive for small firms.
 - **Key features:** ATS, CRM, resume harvesting, timesheet/billing, job board integrations, duplicate candidate detection, "Diva Score" matching, some compliance fields
-- **Weaknesses vs JobSeam:** No OPT/STEM-specific tracking (no unemployment day counting, no I-983 status, no STEM extension recordkeeping); aging UI; no modern AI matching; no market intelligence; no email req ingestion; limited recent innovation; onboarding still heavy
+- **Weaknesses vs JobSeam:** No OPT/STEM-specific tracking (no unemployment day counting, no I-983 status, no STEM extension recordkeeping); aging UI; no modern AI matching; no market intelligence; no email requirement ingestion; limited recent innovation; onboarding still heavy
 - **Recent direction:** Stable but slow-moving. Retains customers through incumbency. No major product announcements. Vulnerable to displacement — particularly among firms that have outgrown it or need compliance depth.
 
 ---
@@ -56,7 +56,7 @@ JobSeam is the newest entrant and the only one built from scratch on a modern ar
 - **Target:** Boutique to mid-size staffing firms, retained/contingency search, professional staffing
 - **Pricing:** Starter ~$99/user/month; Professional ~$125–165/user/month; Enterprise custom. Annual discounts available. Per-user.
 - **Key features:** ATS + CRM, pipeline tracking, email integration, job board posting, mobile app, Crelate Automate workflows, reporting/analytics, Crelate Recruit and Crelate Engage products
-- **Weaknesses vs JobSeam:** No OPT/STEM or immigration compliance; no IT-specific bench management; no market intelligence; no email req ingestion; no consultant-side portal; invoicing/timesheets limited; not differentiated for IT consulting
+- **Weaknesses vs JobSeam:** No OPT/STEM or immigration compliance; no IT-specific bench management; no market intelligence; no email requirement ingestion; no consultant-side portal; invoicing/timesheets limited; not differentiated for IT consulting
 - **Recent direction:** Bullhorn-displacement play among smaller agencies. Product split into Recruit and Engage. Pushing automation and AI features. Growing by picking up firms frustrated by Bullhorn's cost and complexity.
 
 ---
@@ -66,7 +66,7 @@ JobSeam is the newest entrant and the only one built from scratch on a modern ar
 - **Target:** IT staffing firms, diversity staffing agencies, mid-size US consulting shops; popular with firms placing H-1B/OPT workers
 - **Pricing:** ATS ~$24/user/month; full suite ~$48/user/month. Free trial. Per-user.
 - **Key features:** ATS with AI resume parsing, 50+ job board integrations, candidate sourcing automation, workforce management, background check integrations, basic compliance tracking, analytics, Ceipal AI (GPT features added ~2023)
-- **Weaknesses vs JobSeam:** Per-user pricing scales quickly; OPT/STEM compliance is surface-level (no I-983 checkpoints, no unemployment day tracking, no PAF document generation); no two-way AI matching; no built-in market intelligence panels; no email req ingestion; consultant portal is minimal
+- **Weaknesses vs JobSeam:** Per-user pricing scales quickly; OPT/STEM compliance is surface-level (no I-983 checkpoints, no unemployment day tracking, no PAF document generation); no two-way AI matching; no built-in market intelligence panels; no email requirement ingestion; consultant portal is minimal
 - **Recent direction:** Heavy AI investment, expanded integrations, growth funding ~2022–2023. Targeting mid-market expansion. Closest current competitor to JobSeam by audience but significantly weaker on compliance depth.
 
 ---
@@ -76,7 +76,7 @@ JobSeam is the newest entrant and the only one built from scratch on a modern ar
 - **Target:** Boutique/small staffing agencies, executive search firms, independent recruiters, international agencies
 - **Pricing:** Pro ~$85/user/month; Business ~$125/user/month; Enterprise custom. ~20% annual discount. Per-user.
 - **Key features:** Combined ATS + CRM, kanban pipeline, Gmail/Outlook integration, Chrome sourcing extension, resume parsing, WhatsApp integration (~2023), API access, basic reporting
-- **Weaknesses vs JobSeam:** No immigration or OPT/STEM compliance; no market intelligence; no email req ingestion; no consultant portal; designed for generalist recruiting, not IT bench management; no invoicing or timesheet module; no AI matching engine
+- **Weaknesses vs JobSeam:** No immigration or OPT/STEM compliance; no market intelligence; no email requirement ingestion; no consultant portal; designed for generalist recruiting, not IT bench management; no invoicing or timesheet module; no AI matching engine
 - **Recent direction:** GPT-based features, WhatsApp integration, growing internationally (UK, AU, Middle East). Modern UX focus. Not moving toward compliance depth — different trajectory from JobSeam.
 
 ---
@@ -88,7 +88,7 @@ JobSeam is the newest entrant and the only one built from scratch on a modern ar
 | ATS / candidate management | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | CRM / client management | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | Placement pipeline tracking | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| Email req ingestion & parsing | ✓ | — | — | — | — | — | — |
+| Email requirement ingestion & parsing | ✓ | — | — | — | — | — | — |
 | Two-way AI matching | ✓ | Partial* | Partial* | Basic | — | — | — |
 | Market intelligence (13 panels) | ✓ | — | — | — | — | — | — |
 | OPT/STEM OPT tracking | ✓ | — | Surface | — | — | — | — |
@@ -191,7 +191,7 @@ Ceipal is the highest-priority displacement target: same niche (IT staffing, OPT
 | Reviewed public PAF pages | ✓ Built in | — Not available |
 | Two-way AI matching (job→person AND person→job) | ✓ Native | Partial (one-direction, bolt-on AI) |
 | Market intelligence (13 panels) | ✓ Built in | — Not available |
-| Email req ingestion and parsing | ✓ Built in | — Not available |
+| Email requirement ingestion and parsing | ✓ Built in | — Not available |
 | Consultant portal (review, upload, corrections) | ✓ Full portal | Minimal |
 | Hiring manager portal | ✓ Built in | — Not available |
 | Per-team pricing | ✓ $299/mo for 5 users | Per-user ($48 × 5 = $240/mo, but fewer features) |

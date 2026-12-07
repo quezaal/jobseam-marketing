@@ -132,7 +132,7 @@
       <div class="panel-card">
         <div class="pc-icon">📈</div>
         <div class="pc-name">Jobs Over Time</div>
-        <div class="pc-desc">Line chart showing daily job count over the selected period (7/14/30/60/90 days). Shows market velocity: are req volumes growing, shrinking, or stable? Reflects current dashboard filter state.</div>
+        <div class="pc-desc">Line chart showing daily job count over the selected period (7/14/30/60/90 days). Shows market velocity: are requirement volumes growing, shrinking, or stable? Reflects current dashboard filter state.</div>
         <span class="pc-badge badge-static">Trend view (no drill-through)</span>
       </div>
       <div class="panel-card">
@@ -150,7 +150,7 @@
       <div class="panel-card">
         <div class="pc-icon">🗺</div>
         <div class="pc-name">Market Explorer</div>
-        <div class="pc-desc">A second drill-down panel (companion to Job Explorer) with 4 levels: Markets → Work Setting → Job Category → Location. Clicking a Location at level 4 opens Jobs filtered by that specific location. Designed for geographic bench-to-req scouting.</div>
+        <div class="pc-desc">A second drill-down panel (companion to Job Explorer) with 4 levels: Markets → Work Setting → Job Category → Location. Clicking a Location at level 4 opens Jobs filtered by that specific location. Designed for geographic bench-to-requirement scouting.</div>
         <span class="pc-badge badge-drill">Drill-through to location at level 4</span>
       </div>
     </div>
@@ -343,7 +343,7 @@
       <li><strong>Right-click context menu</strong>: Flag as Applied / Rejected / Maybe / Revisit / Clear. Open Activity &amp; Notes. Open Global Activity Log. Open original job URL.</li>
       <li><strong>Job status indicators</strong>: Unread/Read state per row. Color-coded flag strip (green=Applied, red=Rejected, amber=Maybe, purple=Revisit).</li>
       <li><strong>Candidate match count</strong>: Each job row shows how many consultant matches exist for it, with a 🎯 link to the Match page pre-loaded with that job.</li>
-      <li><strong>Track as Req</strong>: Button in reading pane creates a private requisition from any job, connecting the public Jobs market intelligence to the internal req pipeline.</li>
+      <li><strong>Track as Requirement</strong>: Button in reading pane creates a private requisition from any job, connecting the public Jobs market intelligence to the internal requirement pipeline.</li>
       <li><strong>Activity &amp; Notes panel</strong>: Per-job notes and submission history. Accessible from right-click or reading pane.</li>
       <li><strong>Import modal</strong>: Bulk import jobs via the ↗ Import button.</li>
       <li><strong>Rows per page</strong>: 20 / 50 / 100 rows. First / Previous / Next / Last pagination controls.</li>
@@ -461,8 +461,8 @@
     <ul class="feat-list">
       <li><strong>Job enrichment</strong>: Raw scraped job postings (HTML, truncated text, inconsistent formatting) are processed overnight by an LLM that extracts and normalizes: title, skill list, seniority level, rate range (min/max/unit), work setting, employment type, visa requirements, and location. The enriched record is what the Jobs page, filters, and match engine use.</li>
       <li><strong>Resume parsing</strong>: When a consultant uploads a resume (PDF, DOCX, or text), the same LLM pipeline extracts a structured skill graph: skills with years of experience, seniority signal, target roles, and education. The structured profile is used directly for match scoring.</li>
-      <li><strong>Email req parsing</strong>: Vendor email blasts are parsed by the LLM into structured req cards (title, skills, rate, visa, location). Multi-req emails split into separate cards automatically. The parsed data goes through the review queue before becoming a confirmed req record.</li>
-      <li><strong>Exact + semantic matching</strong>: The match engine scores each consultant against each req using exact skill match (Spring Boot = Spring Boot) and semantic equivalence (Spring Boot covers Spring Framework; Java covers J2EE). Semantic equivalence is defined by a curated mapping layer, not raw embedding similarity, so matches are explainable and auditable.</li>
+      <li><strong>Email requirement parsing</strong>: Vendor email blasts are parsed by the LLM into structured requirement cards (title, skills, rate, visa, location). Multi-requirement emails split into separate cards automatically. The parsed data goes through the review queue before becoming a confirmed requirement record.</li>
+      <li><strong>Exact + semantic matching</strong>: The match engine scores each consultant against each requirement using exact skill match (Spring Boot = Spring Boot) and semantic equivalence (Spring Boot covers Spring Framework; Java covers J2EE). Semantic equivalence is defined by a curated mapping layer, not raw embedding similarity, so matches are explainable and auditable.</li>
       <li><strong>Score recalculation</strong>: Match scores are recalculated every time a consultant re-uploads their resume. The advisor sees the before/after score, making the coaching loop measurable.</li>
       <li><strong>LLM provider control</strong>: Admins choose the LLM provider and model in system config. AI-intensive features are gated to system_admin to control cost and access.</li>
     </ul>
@@ -501,7 +501,7 @@
       <div class="panel-card" style="border-color:rgba(37,99,235,.3);">
         <div class="pc-icon">🏢</div>
         <div class="pc-name">IT Staffing / C2C / Bench Sales Firms</div>
-        <div class="pc-desc" style="margin-bottom:12px;">One supported context. Bench sales teams match consultants on their bench to vendor job requisitions. Reqs arrive via vendor email blasts; the platform parses them automatically and scores consultants against each one.</div>
+        <div class="pc-desc" style="margin-bottom:12px;">One supported context. Bench sales teams match consultants on their bench to vendor job requisitions. Requirements arrive via vendor email blasts; the platform parses them automatically and scores consultants against each one.</div>
         <div style="font-size:11px;color:var(--sub);line-height:1.6;">
           <strong style="color:var(--text);">Talent:</strong> IT consultants on bench<br>
           <strong style="color:var(--text);">Advisor:</strong> Bench sales rep<br>
@@ -602,7 +602,7 @@
           <li>AI match % for any job the advisor selects</li>
           <li>Green chips: exact skill matches</li>
           <li>Amber chips: partial or semantically equivalent matches</li>
-          <li>Red/missing: skills in the job req not found in the talent profile</li>
+          <li>Red/missing: skills in the job requirement not found in the talent profile</li>
           <li>Ability to flag specific skills for the talent to add</li>
           <li>Full resume text and parsed skills visible in the talent pane</li>
         </ul>
@@ -623,7 +623,7 @@
         <div class="sc-title">For Consulting Firms</div>
         <div class="sc-sub">How the loop works in the bench sales context.</div>
         <ul class="sc-options">
-          <li>Bench sales rep reviews consultant's match score for a vendor req</li>
+          <li>Bench sales rep reviews consultant's match score for a vendor requirement</li>
           <li>Sees consultant is at 71%, missing Docker and Kubernetes</li>
           <li>Asks consultant to update resume if they have relevant exp not documented</li>
           <li>Consultant re-uploads updated resume with accurate skill list</li>
