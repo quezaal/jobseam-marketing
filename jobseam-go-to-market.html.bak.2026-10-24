@@ -636,8 +636,8 @@ Same market. Different game.
 "I'm going to show you the entire JobSeam bench sales workflow in 5 minutes, from a new requirement arriving by email to a scored match to a sent RTR. Everything live."
 
 [0:20–1:30]
-[Screen: Requirement Inbox]
-"So here's the Requirement Inbox. These are vendor emails that arrived overnight, already parsed by AI into structured job cards. I can see the job title, the required skills, the rate range, location, and visa requirements, all extracted automatically from the original email."
+[Screen: Requirements Inbox]
+"So here's the Requirements Inbox. These are vendor emails that arrived overnight, already parsed by AI into structured job cards. I can see the job title, the required skills, the rate range, location, and visa requirements, all extracted automatically from the original email."
 
 "See this group here: 'Java Tech Lead, Remote, $75-85/hr'? This requirement arrived from three different vendors on the same day. JobSeam auto-grouped them, so I see one entry, not three duplicates. I can expand to see every version side by side and pick the best one."
 
@@ -829,7 +829,7 @@ Secondary: "See Pricing"</div>
         <div class="caption">JobSeam dashboard, clean requirement inbox with 12 structured cards</div>
       </div>
       <div class="scene-script">
-        <strong>Visual:</strong> Cut to the JobSeam Requirement Inbox. Clean UI. 12 job cards, already extracted and structured. Title, skills, rate range, location, visa all visible at a glance. A "94% match · Arjun M." badge glows.
+        <strong>Visual:</strong> Cut to the JobSeam Requirements Inbox. Clean UI. 12 job cards, already extracted and structured. Title, skills, rate range, location, visa all visible at a glance. A "94% match · Arjun M." badge glows.
         <div class="scene-vo">Voiceover: "With JobSeam, those 40 emails become 12 structured requirement cards overnight. AI reads every one, extracts the job data, and groups the duplicates."</div>
       </div>
     </div>
